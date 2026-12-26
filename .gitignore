@@ -1,0 +1,31 @@
+# Personal data, databases, face crops, thumbnails, uploaded photos, and offline weights
+backend/storage/
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment secrets / local overrides (keep .env.example)
+.env
+.env.*
+backend/.env
+backend/.env.*
+!backend/.env.example
+*.secret
+
+# Virtual environments & portable runtime binaries
+backend/.venv/
+.venv/
+venv/
+runtime/
+
+# Frontend dependencies & build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Python & OS caches / logs
+**/__pycache__/
+*.py[cod]
+*.log
+*.pid
+.DS_Store
+Thumbs.db

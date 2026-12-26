@@ -1,0 +1,12 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+deepface>=0.0.93
+tf-keras>=2.18.0
+retina-face>=0.0.17
+scikit-learn>=1.5.0
+opencv-python>=4.10.0
+pillow>=11.0.0
+numpy>=1.26.0
+aiosqlite>=0.20.0
+python-multipart>=0.0.12
+python-dotenv>=1.0.1
